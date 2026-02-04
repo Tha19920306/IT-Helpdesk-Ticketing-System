@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IT Helpdesk Dashboard</title>
+</head>
+<body>
+    <h1>IT Helpdesk Dashboard</h1>
+    <table border="1">
+        <tr>
+            <th>Issue</th>
+            <th>Priority</th>
+            <th>Status</th>
+        </tr>
+        {% for ticket in tickets %}
+        <tr>
+            <td>{{ ticket.title }}</td>
+            <td>{{ ticket.priority }}</td>
+            <td>{{ ticket.status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/create">Create New Ticket</a>
+</body>
+</html>
